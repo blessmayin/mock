@@ -1,1 +1,1 @@
-hello message part two 
+echo HELLO
