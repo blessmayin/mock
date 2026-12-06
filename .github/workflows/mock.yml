@@ -1,0 +1,10 @@
+name: mock
+on:
+  push:
+    branches: [main, tag-test]
+jobs:
+  mock-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash hello.sh
